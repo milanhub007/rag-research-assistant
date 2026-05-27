@@ -1,0 +1,15 @@
+arxiv
+fastembed
+qdrant-client
+anthropic
+python-dotenv
+fastapi
+uvicorn
+pydantic
+streamlit
+inngest
+requests
+datasets
+ragas
+langchain-anthropic
+pytest
